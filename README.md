@@ -1,6 +1,7 @@
 ## Hi, I'm Victoria! 👋
 
-<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/aa092518-4b32-406b-a397-caf8852d7a9f" />
+<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/1857bf4f-72bf-46ba-9ac5-352a0edcaab8" />
+
 
 
 **Forensic DNA Analyst | Data Science Graduate Student | Aspiring Data Scientist**
