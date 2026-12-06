@@ -8,9 +8,9 @@
 I'm a forensic DNA analyst with a background in Biology and Forensic Science, currently pursing a Master's degree in Data Science. My goal is to pair my scientific expertise with data-driven methods to solve real-world problems. I welcome the chance to connect with others who share an interest in science, data, and analytics.
 
 
-- 🔭 I’m an ispiring Data Scientist
+- 🔭 I’m an aspiring Data Scientist
 - 🌱 I’m currently learning Python, R, Machine Learning, SQL
 - 👯 I’m looking to collaborate with experienced data scientist and data analysts
 - 🤔 I’m looking for help with beginner-friendly open-source data projects, writing cleaner Python and R, and mastering GitHub workflows
-- ⚡ Fun fact: I am a Forensic Scientist
+
 
